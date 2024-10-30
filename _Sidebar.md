@@ -8,7 +8,7 @@
 - [🤝 협업 방식](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%A4%9D-%ED%98%91%EC%97%85-%EB%B0%A9%EC%8B%9D)
 
 ## 📋 Convention
-- [📈 Git 전략](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%88-Git-%EC%A0%84%EB%9E%B5){: target="_blank"}
+- [📈 Git 전략](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%88-Git-%EC%A0%84%EB%9E%B5)
 
 ## 🎨기획 및 디자인
 - <a href="https://www.figma.com/board/5rogKirckwrju6M8vLVuq4/Kolown---And03?node-id=0-1&t=SyC6H3RUligkLLxz-1" target="_blank">FigJam - 아이디어 노트</a>
