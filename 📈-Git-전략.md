@@ -1,23 +1,13 @@
-## Commit Message Convention
 
-<br/>
+## ✒ Commit Convention
 
-Commit 기록을 보고 완료한 기능이 무엇인지 잘 파악하기 위해 아래와 같은 규칙으로 작성한다.
+`Commit` 내역 만으로 완료한 기능의 히스토리를 파악하기 쉽도록 `Commit Convention`적용.
 
-<br/>
+    Header: 제목 이름
+    - 디테일한 사항들은
+    - 이렇게 추가해요
 
-``` bash
-
-{Header}: {완료한 기능 제목}
-- Detail1
-- Detail2
-...
-
-```
-
-## Header 목록
-
-<br/>
+### Header 목록
 
 |Header|Content|
 |:---|:-----|
@@ -27,51 +17,43 @@ Commit 기록을 보고 완료한 기능이 무엇인지 잘 파악하기 위해
 |**Docs**|문서 수정, 주석 추가|
 |**File**|파일 삭제, 이름 변경|
 |**Chore**|이외 프로젝트 변경사항(빌드, 버전 변경)|
-    
 
-<details>
-<summary>예시</summary>
-<div markdown="1">
+<br>
 
-<br/>
+## ✒ Branch Convention
 
-    Header: 제목 이름
-    - 디테일한 사항들은
-    - 이렇게 추가해요
+서로의 작업을 빠르게 합쳐, 변화에 유연하게 대응하기 위해 `GitHub Flow`를 활용.
 
-</div>
-</details>
+<br>
 
-## Branch Convention
+### 🌿 Branch Naming
 
-- 서로의 작업을 빠르게 합쳐, 변화에 빠르게 대응하기 위하여 GitHub Flow를 활용
+|Branch Name|Description|
+|:---|:-----|
+|**main**|배포가 가능할 정도로 리뷰된 코드 & 앞으로의 추가 개발의 base가 될 수 있는 코드|  
+|**dev**|개발중인 branch, feature의 merge 대상|
+|**feature**|기능 단위의 branch|
 
-### Branch
+<br>
 
-- main
+### 📤 Push 순서
 
-    => 배포가 가능할 정도로 리뷰된 코드 & 앞으로의 추가 개발의 base가 될 수 있는 코드
-    
-- dev
+> 1. 작업진행
+> 2. git pull {remote} dev
+> 3. push → pr - dev
 
-    =>개발중인 branch, feature의 merge 대상
-    
-- feature
-    
-    => 기능 단위의 branch
-    
 
-- 작업진행 → dev pull → push → pr - dev
-- pull을 할 때에는 rebase를 활용
-- git pull —rebase remote [branch]
+※ pull을 할 때에는 rebase를 활용 ( _**git pull —rebase remote [branch]**_ )
 
 ```
 feature/branch-name
 ```
 
-## Pull Request Convention
+<br>
 
-[{task_name}/#{issue_number}] 끝마친 작업 나열
+## ✒ Pull Request Convention
+
+**[{task_name}/#{issue_number}] 끝마친 작업 나열**
 
 ```kotlin
 [Login/#2] 로그인 api 연결 
@@ -79,7 +61,9 @@ feature/branch-name
 
 - github PR merge 할 때 옵션을 rebase로 지정하기
 
-## Issue Convention
+<br>
+
+## ✒ Issue Convention
 
 - Issue를 생성할 때 Create Branch를 하여 Issue와 연결된 Branch를 생성한다.
 - 연결된 Branch가 아닌 경우에 해당 이슈와 관련된 commit을 하면 #{issue_number}를 명시한다.
