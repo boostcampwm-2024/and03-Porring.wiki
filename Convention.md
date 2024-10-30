@@ -1,13 +1,13 @@
-# 📈 Git 전략
+## 📈 Git 전략
 
-## GitHub Flow
+### GitHub Flow
 
 - 출시를 고려하고 있지 않기 때문에 Git Flow와 같이 무거운 전략이 필요 없을 것으로 판단
 - 서로의 작업을 빠르게 합쳐, 변화에 빠르게 대응하기 위함
 
-## Commit Message Convention
+### Commit Message Convention
 
-### **Feat** - 기능 개발
+#### **Feat** - 기능 개발
 
 - **UI** - 화면 개발 (View, compose)
 - **Fix** - 버그 픽스
@@ -26,7 +26,7 @@
 
 #{issue_number}를 붙여서 issue를 활용해보자
 
-# 문서화 규칙
+## 문서화 규칙
 
 - 완료한 기능 명세
 - 
@@ -46,11 +46,7 @@ Wiki와 Notion에 모두 정리
 
 면접관들에게 어떤 것을 보여주고 싶은지를 생각하고 그런 것들을 작성한다.
 
-# 역할 분담
-
-- wiki 매주 담당정해서 정리하는게 어떤지?
-
-# 브랜치 전략 - Github Flow
+## 브랜치 전략 - Github Flow
 
 - git flow?
 - main
@@ -82,7 +78,7 @@ GitHub Flow를 사용하여 개발 진행해보는 걸로
 
 feature/branch-name
 
-# Pull Request Convention
+## Pull Request Convention
 
 [{task_name}/#{issue_number}] 끝마친 작업 나열
 
@@ -90,6 +86,6 @@ feature/branch-name
 [Login/#2] 로그인 api 연결 
 ```
 
-# Issue Convention
+## Issue Convention
 
 브랜치 전략을 따라가도 될 듯?
