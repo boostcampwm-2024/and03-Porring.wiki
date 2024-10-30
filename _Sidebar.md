@@ -7,7 +7,7 @@
 - [📋 팀 문화](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%8B-Team-Culture)
 - [🤝 협업 방식](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%A4%9D-%ED%98%91%EC%97%85-%EB%B0%A9%EC%8B%9D)
 
-## 📋 [Convention]
+## 📋 Convention
 - [📈 Git 전략](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%88-Git-%EC%A0%84%EB%9E%B5)
 
 ## 🎨기획 및 디자인
