@@ -3,7 +3,7 @@
 ## 📋 [Convention](https://github.com/boostcampwm-2024/and03-Porring/wiki/Convention)
 - [Commit Message](https://github.com/boostcampwm-2024/and03-Porring/wiki/Convention#commit-message-convention
 )
-- [Branch](https://github.com/boostcampwm-2024/and03-Porring/wiki/Convention#%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5---github-flow
+- [Branch](https://github.com/boostcampwm-2024/and03-Porring/wiki/Convention#branch-convention
 )
 - [Pull Request](https://github.com/boostcampwm-2024/and03-Porring/wiki/Convention#pull-request-convention
 )
