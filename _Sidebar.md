@@ -14,10 +14,12 @@
 
 ## 주간회의
 <details>
-<summary>📝 1주차 주간 회의</summary>
+<summary>📝 1주차 회의</summary>
 <div markdown="1">
 
-- [🧾 DAY 1 주간 회의](https://midi-fenugreek-1d5.notion.site/2024-10-28-de127cb3f03b4b409fb06559618e5dc7?pvs=4)
+- [🧾 DAY 1 회의](https://midi-fenugreek-1d5.notion.site/2024-10-28-de127cb3f03b4b409fb06559618e5dc7?pvs=4)
+- [🧾 DAY 2 회의](https://www.notion.so/2024-10-29-b36ebc1dfcb143d8896615f9787877c7?pvs=4)
+- [🧾 DAY 3 회의](https://www.notion.so/2024-10-30-f3868a9cf7f84002b9149cb45eaeb021?pvs=4)
 
 </div>
 </details>
