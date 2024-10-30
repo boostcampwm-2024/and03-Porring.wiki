@@ -3,8 +3,8 @@
 [🏚 Home](https://github.com/boostcampwm-2024/and03-Porring/wiki)
 
 ## ✨ We are KOLOWN! ✨
-- [📢 Ground Rule](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%A2-Ground-Rule)
-- [📋 Team Culture](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%8B-Team-Culture)
+- [📢 그라운드 룰](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%A2-Ground-Rule)
+- [📋 팀 문화](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%8B-Team-Culture)
 
 ## 📋 [Convention](https://github.com/boostcampwm-2024/and03-Porring/wiki/Convention)
 - [Commit Message](https://github.com/boostcampwm-2024/and03-Porring/wiki/Convention#commit-message-convention
