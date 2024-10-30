@@ -1,6 +1,4 @@
-## 📈 Git 전략
-
-### Commit Message Convention
+## Commit Message Convention
 
 <br/>
 
@@ -17,7 +15,7 @@ Commit 기록을 보고 완료한 기능이 무엇인지 잘 파악하기 위해
 
 ```
 
-### Header 목록
+## Header 목록
 
 <br/>
 
@@ -37,11 +35,9 @@ Commit 기록을 보고 완료한 기능이 무엇인지 잘 파악하기 위해
 
 <br/>
 
-    ```
     Header: 제목 이름
     - 디테일한 사항들은
     - 이렇게 추가해요
-    ```
 
 </div>
 </details>
