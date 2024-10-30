@@ -3,7 +3,7 @@
 [🏚 Home](https://github.com/boostcampwm-2024/and03-Porring/wiki)
 
 ## ✨ We are KOLOWN! ✨
-- [📢 Ground Rule](https://github.com/boostcampwm-2024/and03-Porring/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0)
+- [📢 Ground Rule](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%A2-Ground-Rule)
 
 ## 📋 [Convention](https://github.com/boostcampwm-2024/and03-Porring/wiki/Convention)
 - [Commit Message](https://github.com/boostcampwm-2024/and03-Porring/wiki/Convention#commit-message-convention
