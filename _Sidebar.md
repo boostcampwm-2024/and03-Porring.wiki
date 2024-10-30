@@ -11,7 +11,7 @@
 - [📈 Git 전략](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%88-Git-%EC%A0%84%EB%9E%B5)
 
 
-<a href="https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%88-Git-%EC%A0%84%EB%9E%B5" target="_blank" rel="noopener noreferrer">전략 링크</a>
+<a href="https://www.figma.com/board/5rogKirckwrju6M8vLVuq4/Kolown---And03?node-id=0-1&t=SyC6H3RUligkLLxz-1" target="_blank" rel="noopener noreferrer">전략 링크</a>
 
 ## 🎨기획 및 디자인
 - [FigJam - 아이디어 노트](https://www.figma.com/board/5rogKirckwrju6M8vLVuq4/Kolown---And03?node-id=0-1&t=SyC6H3RUligkLLxz-1)
