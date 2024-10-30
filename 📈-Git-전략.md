@@ -18,6 +18,8 @@
 |**File**|파일 삭제, 이름 변경|
 |**Chore**|이외 프로젝트 변경사항(빌드, 버전 변경)|
 
+---
+
 <br>
 
 ## ✒ Branch Convention
@@ -49,6 +51,8 @@
 feature/branch-name
 ```
 
+---
+
 <br>
 
 ## ✒ Pull Request Convention
@@ -60,6 +64,8 @@ feature/branch-name
 ```
 
 - github PR merge 할 때 옵션을 rebase로 지정하기
+
+---
 
 <br>
 
