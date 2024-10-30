@@ -9,6 +9,9 @@
 )
 - [Issue](https://github.com/boostcampwm-2024/and03-Porring/wiki/Convention#issue-convention)
 
+## 🎨기획 및 디자인
+- [Figma](https://www.figma.com/design/4unGJAjWv0rjnGLsdzjR6m/Temp---And03?node-id=0-1&node-type=canvas&t=2fyLWZ61sjswmPYv-0)
+
 ## 주간회의
 <details>
 <summary>📝 1주차 주간 회의</summary>
