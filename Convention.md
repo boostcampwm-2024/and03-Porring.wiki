@@ -5,26 +5,54 @@
 - 출시를 고려하고 있지 않기 때문에 Git Flow와 같이 무거운 전략이 필요 없을 것으로 판단
 - 서로의 작업을 빠르게 합쳐, 변화에 빠르게 대응하기 위함
 
+
 ### Commit Message Convention
 
-#### **Feat** - 기능 개발
+<br/>
 
-- **UI** - 화면 개발 (View, compose)
-- **Fix** - 버그 픽스
-- **Refactor** - 리팩토링 진행
-- **Docs** - 문서 수정, 주석 추가
-- **File** - 파일 삭제, 이름 변경
-- **Chore** - 잡것 (빌드 변경 등 잡다한 사항)
-- 다음과 같은 형태로 작성
+Commit 기록을 보고 완료한 기능이 무엇인지 잘 파악하기 위해 아래와 같은 규칙으로 작성한다.
+
+<br/>
+
+``` bash
+
+{Header}: {완료한 기능 제목}
+- Detail1
+- Detail2
+...
+
+```
+
+### Header 목록
+
+<br/>
+
+|Header|Content|
+|:---|:-----|
+|**UI**|화면 개발 (View, compose)|
+|**Fix**|버그 픽스|
+|**Refactor**|리팩토링 진행|
+|**Docs**|문서 수정, 주석 추가|
+|**File**|파일 삭제, 이름 변경|
+|**Chore**|이외 프로젝트 변경사항(빌드, 버전 변경)|
     
+
+<details>
+<summary>예시</summary>
+<div markdown="1">
+
+<br/>
+
     ```
     Header: 제목 이름
     - 디테일한 사항들은
     - 이렇게 추가해요
     ```
+
+</div>
+</details>
     
 
-#{issue_number}를 붙여서 issue를 활용해보자
 
 ## 문서화 규칙
 
