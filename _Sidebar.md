@@ -18,7 +18,6 @@
 <details>
 <summary><h3>📚 기획정리</h3></summary>
 <div markdown="1">
-
 - [🎙 리서치: 인터뷰](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%8E%99-%EB%A6%AC%EC%84%9C%EC%B9%98:-%EC%9D%B8%ED%84%B0%EB%B7%B0)
 
 - [📝 구체화: C4모델 작성](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%9D-C4%EB%AA%A8%EB%8D%B8-%EC%9E%91%EC%84%B1)
