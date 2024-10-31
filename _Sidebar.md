@@ -16,7 +16,7 @@
 - [Figma - 디자인 노트](https://www.figma.com/design/4unGJAjWv0rjnGLsdzjR6m/Temp---And03?node-id=0-1&node-type=canvas&t=2fyLWZ61sjswmPYv-0)
 
 <details>
-<summary>📚 기획정리</summary>
+<summary><h3>📚 기획정리</h3></summary>
 <div markdown="1">
 
 - [🎙 리서치: 인터뷰](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%8E%99-%EB%A6%AC%EC%84%9C%EC%B9%98:-%EC%9D%B8%ED%84%B0%EB%B7%B0)
