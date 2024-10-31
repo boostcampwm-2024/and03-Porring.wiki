@@ -15,9 +15,18 @@
 - [FigJam - 아이디어 노트](https://www.figma.com/board/5rogKirckwrju6M8vLVuq4/Kolown---And03?node-id=0-1&t=SyC6H3RUligkLLxz-1)
 - [Figma - 디자인 노트](https://www.figma.com/design/4unGJAjWv0rjnGLsdzjR6m/Temp---And03?node-id=0-1&node-type=canvas&t=2fyLWZ61sjswmPYv-0)
 
+<details>
+<summary>📚 기획정리</summary>
+<div markdown="1">
+
+- [🎙 리서치: 인터뷰](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%8E%99-%EB%A6%AC%EC%84%9C%EC%B9%98:-%EC%9D%B8%ED%84%B0%EB%B7%B0)
+
+</div>
+</details>
+
 ## 주간회의
 <details>
-<summary>📝 1주차 회의</summary>
+<summary>📝 Week.1</summary>
 <div markdown="1">
 
 - [🧾 DAY 1 회의](https://midi-fenugreek-1d5.notion.site/2024-10-28-de127cb3f03b4b409fb06559618e5dc7?pvs=4)
