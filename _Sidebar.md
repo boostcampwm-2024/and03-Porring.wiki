@@ -2,16 +2,16 @@
 
 [🏚 Home](https://github.com/boostcampwm-2024/and03-Porring/wiki)
 
-## ✨ We are KOLOWN! ✨
+# ✨ We are KOLOWN! ✨
 - [📢 그라운드 룰](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%A2-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [📋 팀 문화](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%8B-%ED%8C%80-%EB%AC%B8%ED%99%94)
 - [🤝 협업 방식](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%A4%9D-%ED%98%91%EC%97%85-%EB%B0%A9%EC%8B%9D)
 
-## 📋 Convention
+# 📋 Convention
 - [📈 Git 전략](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%88-Git-%EC%A0%84%EB%9E%B5)
 
 
-## 🎨기획 및 디자인
+# 🎨기획 및 디자인
 - [FigJam - 아이디어 노트](https://www.figma.com/board/5rogKirckwrju6M8vLVuq4/Kolown---And03?node-id=0-1&t=SyC6H3RUligkLLxz-1)
 - [Figma - 디자인 노트](https://www.figma.com/design/4unGJAjWv0rjnGLsdzjR6m/Temp---And03?node-id=0-1&node-type=canvas&t=2fyLWZ61sjswmPYv-0)
 
@@ -24,7 +24,7 @@
 </div>
 </details>
 
-## 주간회의
+# 주간회의
 <details>
 <summary>📝 Week.1</summary>
 <div markdown="1">
