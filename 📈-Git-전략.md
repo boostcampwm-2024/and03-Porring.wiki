@@ -70,14 +70,15 @@ feature/branch-name
 
 6. `PR` 병합시 graph 히스토리를 선형으로 관리하기 위해 옵션을 Rebase로 지정하기.
 
-7. `PR` 네이밍은 다음과 같이 작성.
+7. 병합이 완료된 `branch`는 **Remote Repository**에서 삭제하기.
+
+8. `PR` 네이밍은 다음과 같이 작성.
 
     **[{task_name}/#{issue_number}] 끝마친 작업 나열**
 
     ```kotlin
     [Login/#2] 로그인 api 연결 
     ```
-
 
 ---
 
@@ -86,12 +87,8 @@ feature/branch-name
 ## ✒ Issue Convention
 
 1. 작업 진행시 `Issue` 선택 후 내부의 **Create Branch**를 통해 연동된 `Branch`생성 후 작업 진행하기.
+    - 작업 완료 후 `branch`삭제 시 `Issue`가 자동으로 닫히도록 하기 위함.
 
 2. `commit`시 작업 내용과 연관된 `Issue`번호를 마지막에 적어주기 #{issue_number}
     - 다른 Issue의 작업을 진행할 경우에는 해당 Issue번호를 함께 적기<br>
         _ex) 버그 해결과 같은 작업_
-
-
-- Issue를 생성할 때 Create Branch를 하여 Issue와 연결된 Branch를 생성한다.
-- 연결된 Branch가 아닌 경우에 해당 이슈와 관련된 commit을 하면 #{issue_number}를 명시한다.
-- Issue의 Naming은 `[작업이름] 설명`으로?
