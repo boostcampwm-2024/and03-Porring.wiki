@@ -35,4 +35,15 @@
 </div>
 </details>
 
+# 팀회고
+<details>
+<summary>📝 Week.1</summary>
+<div markdown="1">
+
+- [🧾 WEEK 1 팀회고](https://midi-fenugreek-1d5.notion.site/11-1-c23974a340d146999725ad78eca5ce67?pvs=4)
+
+
+</div>
+</details>
+
 <br>
