@@ -23,6 +23,9 @@
 
 </details>
 
+# 기술스택
+- [💻 사용 기술](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%92%BB-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
+
 # 주간회의
 <details>
 <summary>📝 Week.1</summary>
