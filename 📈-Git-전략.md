@@ -12,6 +12,7 @@
 |Header|Content|
 |:---|:-----|
 |**UI**|화면 개발 (View, compose)|
+|**Feat**|기능 개발|
 |**Fix**|버그 픽스|
 |**Refactor**|리팩토링 진행|
 |**Docs**|문서 수정, 주석 추가|
