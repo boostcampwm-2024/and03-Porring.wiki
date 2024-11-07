@@ -30,7 +30,7 @@
 
 <details><summary><h3>⚙ 기술 분석</h3></summary>
 
-- [📔 이미지 압축](https://midi-fenugreek-1d5.notion.site/d790ceac2fb04be0bc60f0f57b18d8b3?pvs=4)
+- [📥 Image Compress](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%A5-Image-Compress)
 - [📔 이미지 리사이징](https://midi-fenugreek-1d5.notion.site/29d03291ce5e44fdbb5af39aed85bc71?pvs=4)
 - [📷 Camera](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%B7-Camera)
 
