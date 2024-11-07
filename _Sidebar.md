@@ -53,7 +53,10 @@
 <summary>📝 Week.2</summary>
 <div markdown="1">
 
-- [🧾 DAY 6 회의](https://midi-fenugreek-1d5.notion.site/2024-10-28-de127cb3f03b4b409fb06559618e5dc7?pvs=4)
+- [🧾 DAY 6 회의]()
+- [🧾 DAY 6 회의]()
+- [🧾 DAY 6 회의]()
+- [🧾 DAY 6 회의]()
 
 </div>
 </details>
