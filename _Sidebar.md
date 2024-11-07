@@ -50,10 +50,6 @@
 </details>
 
 # 팀회고
-<details>
 - [🧾 WEEK 1 팀회고](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%A7%BE-WEEK-1-%ED%8C%80%ED%9A%8C%EA%B3%A0)
-
-
-</details>
 
 <br>
