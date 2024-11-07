@@ -25,7 +25,7 @@
 
 # 기술
 - [💻 사용 기술](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%92%BB-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
-- [📔 개발 일지](https://github.com/boostcampwm-2024/and03-Porring/wiki/%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80)
+- [📔 개발 일지](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%94-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80)
 <details>
 <summary>💻기술적 고민</summary>
 <div markdown="1">
