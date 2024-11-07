@@ -49,6 +49,15 @@
 </div>
 </details>
 
+<details>
+<summary>📝 Week.2</summary>
+<div markdown="1">
+
+- [🧾 DAY 6 회의](https://midi-fenugreek-1d5.notion.site/2024-10-28-de127cb3f03b4b409fb06559618e5dc7?pvs=4)
+
+</div>
+</details>
+
 # 팀회고
 - [🧾 WEEK 1 팀회고](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%A7%BE-WEEK-1-%ED%8C%80%ED%9A%8C%EA%B3%A0)
 
