@@ -21,20 +21,19 @@
 - [📝 [구체화] 백로그](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%91-%EB%B0%B1%EB%A1%9C%EA%B7%B8)
 
 ### 🎨 디자인
-- [FigJam - 아이디어 노트](https://www.figma.com/board/5rogKirckwrju6M8vLVuq4/Kolown---And03?node-id=0-1&t=SyC6H3RUligkLLxz-1)
-- [Figma - 디자인 노트](https://www.figma.com/design/4unGJAjWv0rjnGLsdzjR6m/Temp---And03?node-id=0-1&node-type=canvas&t=2fyLWZ61sjswmPYv-0)
+- [🔗 FigJam - 아이디어 노트](https://www.figma.com/board/5rogKirckwrju6M8vLVuq4/Kolown---And03?node-id=0-1&t=SyC6H3RUligkLLxz-1)
+- [🔗 Figma - 디자인 노트](https://www.figma.com/design/4unGJAjWv0rjnGLsdzjR6m/Temp---And03?node-id=0-1&node-type=canvas&t=2fyLWZ61sjswmPYv-0)
 
 
 ### ⌨ 개발
   
-
 - [⚙ [기술 분석] Image Compress](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%A5-Image-Compress)
 - [⚙ [기술 분석] 이미지 리사이징](https://midi-fenugreek-1d5.notion.site/29d03291ce5e44fdbb5af39aed85bc71?pvs=4)
 - [⚙ [기술 분석] Camera](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%B7-Camera)
 
 <br/>
 
-# 📚 Archive
+<details><summary><h1>📚 Archive</h1></summary>
 
 ## 주간회의
 <details>
@@ -58,9 +57,9 @@
 - [🧾 DAY 9 회의](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%9D-%ED%9A%8C%EC%9D%98%EB%A1%9D-%E2%80%90-Week-2#day-9-2024117)
 
 </div>
-</details>
+
 
 ## 팀회고
 - [🧾 WEEK 1 팀회고](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%A7%BE-WEEK-1-%ED%8C%80%ED%9A%8C%EA%B3%A0)
 
-<br>
+</details>
