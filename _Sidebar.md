@@ -10,8 +10,6 @@
 ## 📋 Convention
 - [📈 Git 전략](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%88-Git-%EC%A0%84%EB%9E%B5)
 
-___
-
 # 🖼 Porring
 
 ## 🎨기획 및 디자인
