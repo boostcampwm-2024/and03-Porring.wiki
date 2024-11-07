@@ -31,7 +31,8 @@
 <div markdown="1">
 
 - [📔 이미지 압축](https://midi-fenugreek-1d5.notion.site/d790ceac2fb04be0bc60f0f57b18d8b3?pvs=4)
-- [📔 이미지 리아시징](https://midi-fenugreek-1d5.notion.site/29d03291ce5e44fdbb5af39aed85bc71?pvs=4)
+- [📔 이미지 리사이징](https://midi-fenugreek-1d5.notion.site/29d03291ce5e44fdbb5af39aed85bc71?pvs=4)
+- [📔 Camera Api](https://midi-fenugreek-1d5.notion.site/Camera-api-ef380c5026304f8a8a64b4cfd2ed69d2?pvs=4)
 
 </div>
 </details>
