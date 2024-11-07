@@ -26,6 +26,15 @@
 # 기술
 - [💻 사용 기술](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%92%BB-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 - [📔 개발 일지](https://github.com/boostcampwm-2024/and03-Porring/wiki/%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80)
+<details>
+<summary>💻기술적 고민</summary>
+<div markdown="1">
+
+- [📔 이미지 압축](https://midi-fenugreek-1d5.notion.site/d790ceac2fb04be0bc60f0f57b18d8b3?pvs=4)
+- [📔 이미지 리아시징](https://midi-fenugreek-1d5.notion.site/29d03291ce5e44fdbb5af39aed85bc71?pvs=4)
+
+</div>
+</details>
 
 # 주간회의
 <details>
