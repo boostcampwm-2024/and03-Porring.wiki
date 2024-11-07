@@ -87,4 +87,4 @@ _서비스에 필수적으로 사용되는 카메라 기능 제공을 위해 어
 
 <br/>
 
-[Notion 검색 자료](https://midi-fenugreek-1d5.notion.site/Camera-api-ef380c5026304f8a8a64b4cfd2ed69d2?pvs=4)
+[[Notion] Camera api 알아보기](https://midi-fenugreek-1d5.notion.site/Camera-api-ef380c5026304f8a8a64b4cfd2ed69d2?pvs=4)
