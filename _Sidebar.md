@@ -2,13 +2,15 @@
 
 [🏚 Home](https://github.com/boostcampwm-2024/and03-Porring/wiki)
 
-# ✨ We are KOLOWN! ✨
+<details><summary><h1>✨ We are KOLOWN! ✨</h1></summary>
 - [📢 그라운드 룰](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%A2-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [📋 팀 문화](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%8B-%ED%8C%80-%EB%AC%B8%ED%99%94)
 - [🤝 협업 방식](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%A4%9D-%ED%98%91%EC%97%85-%EB%B0%A9%EC%8B%9D)
 
 ## 📋 Convention
 - [📈 Git 전략](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%88-Git-%EC%A0%84%EB%9E%B5)
+
+</details>
 
 <br/>
 
