@@ -15,28 +15,22 @@
 
 <h1> 🖼 Porring </h1>
 
-## 🎨기획 및 디자인
-- [FigJam - 아이디어 노트](https://www.figma.com/board/5rogKirckwrju6M8vLVuq4/Kolown---And03?node-id=0-1&t=SyC6H3RUligkLLxz-1)
-- [Figma - 디자인 노트](https://www.figma.com/design/4unGJAjWv0rjnGLsdzjR6m/Temp---And03?node-id=0-1&node-type=canvas&t=2fyLWZ61sjswmPYv-0)
-
-<h3>📚 기획정리</h3>
-
+### 📚 기획
 - [🎙 [리서치] 인터뷰](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%8E%99-%EB%A6%AC%EC%84%9C%EC%B9%98:-%EC%9D%B8%ED%84%B0%EB%B7%B0)
 - [📝 [구체화] C4모델 작성](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%9D-C4%EB%AA%A8%EB%8D%B8-%EC%9E%91%EC%84%B1)
 - [📝 [구체화] 백로그](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%91-%EB%B0%B1%EB%A1%9C%EA%B7%B8)
 
-## ⌨ 개발
+### 🎨 디자인
+- [FigJam - 아이디어 노트](https://www.figma.com/board/5rogKirckwrju6M8vLVuq4/Kolown---And03?node-id=0-1&t=SyC6H3RUligkLLxz-1)
+- [Figma - 디자인 노트](https://www.figma.com/design/4unGJAjWv0rjnGLsdzjR6m/Temp---And03?node-id=0-1&node-type=canvas&t=2fyLWZ61sjswmPYv-0)
 
-- [💻 사용 기술](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%92%BB-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
-- [📔 개발 일지](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%94-%EA%B0%9C%EB%B0%9C-%EC%9D%BC%EC%A7%80)
 
-<details><summary><h3>⚙ 기술 분석</h3></summary>
+### ⌨ 개발
+  
 
-- [📥 Image Compress](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%A5-Image-Compress)
-- [📔 이미지 리사이징](https://midi-fenugreek-1d5.notion.site/29d03291ce5e44fdbb5af39aed85bc71?pvs=4)
-- [📷 Camera](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%B7-Camera)
-
-</details>
+- [⚙ [기술 분석] Image Compress](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%A5-Image-Compress)
+- [⚙ [기술 분석] 이미지 리사이징](https://midi-fenugreek-1d5.notion.site/29d03291ce5e44fdbb5af39aed85bc71?pvs=4)
+- [⚙ [기술 분석] Camera](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%B7-Camera)
 
 <br/>
 
