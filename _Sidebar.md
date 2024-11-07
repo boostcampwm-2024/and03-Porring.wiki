@@ -53,10 +53,10 @@
 <summary>📝 Week.2</summary>
 <div markdown="1">
 
-- [🧾 DAY 6 회의]()
-- [🧾 DAY 6 회의]()
-- [🧾 DAY 6 회의]()
-- [🧾 DAY 6 회의]()
+- [🧾 DAY 6 회의](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%9D-%ED%9A%8C%EC%9D%98%EB%A1%9D-%E2%80%90-Week-2#day-6-2024114)
+- [🧾 DAY 7 회의](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%9D-%ED%9A%8C%EC%9D%98%EB%A1%9D-%E2%80%90-Week-2#day-7-2024115)
+- [🧾 DAY 8 회의](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%9D-%ED%9A%8C%EC%9D%98%EB%A1%9D-%E2%80%90-Week-2#day-8-2024116)
+- [🧾 DAY 9 회의](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%9D-%ED%9A%8C%EC%9D%98%EB%A1%9D-%E2%80%90-Week-2#day-9-2024117)
 
 </div>
 </details>
