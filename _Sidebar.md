@@ -37,6 +37,7 @@
 - [⚙ [기술 분석] Image Compress](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%A5-Image-Compress)
 - [⚙ [기술 분석] 이미지 리사이징](https://midi-fenugreek-1d5.notion.site/29d03291ce5e44fdbb5af39aed85bc71?pvs=4)
 - [⚙ [기술 분석] Camera](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%B7-Camera)
+- [⚙ [트러블 슈팅] WindowInset](https://midi-fenugreek-1d5.notion.site/WindowInset-c0fdaf092e244aeeb1f6476dd7a051ba?pvs=4)
 
 <br/>
 
