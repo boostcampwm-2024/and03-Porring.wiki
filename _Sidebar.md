@@ -38,6 +38,7 @@
 - [⚙ [기술 분석] 이미지 리사이징](https://midi-fenugreek-1d5.notion.site/29d03291ce5e44fdbb5af39aed85bc71?pvs=4)
 - [⚙ [기술 분석] Camera](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%B7-Camera)
 - [⚙ [트러블 슈팅] WindowInset](https://midi-fenugreek-1d5.notion.site/WindowInset-c0fdaf092e244aeeb1f6476dd7a051ba?pvs=4)
+- [⚙ [기술 분석] Firebase분석 및 랜덤 로직 적용](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EB%B6%84%EC%84%9D%5D-Firebase%EB%B6%84%EC%84%9D-%EB%B0%8F-%EB%9E%9C%EB%8D%A4-%EB%A1%9C%EC%A7%81-%EC%A0%81%EC%9A%A9)
 
 <br/>
 
