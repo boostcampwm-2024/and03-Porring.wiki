@@ -70,8 +70,8 @@ suspend fun getRandomPost(page: Long, perPage: Long): List<Post> {
 
 ```kotlin
 Post(
-		...
-		random = (0..Long.MAX_VALUE).random()
+    ...
+    random = (0..Long.MAX_VALUE).random()
 )
 ```
 
@@ -81,11 +81,11 @@ Post(
 val randomValue = (0..Long.MAX_VALUE).random()
 
 val result = postCollection
-		// randomValue를 기준으로 시드가 이상인 값을 가져옴
-		.whereGreaterThan("random", randomValue)
-		.orderBy("random", Query.Direction.ASCENDING)
-		.limit(10)
-		.get()
+    // randomValue를 기준으로 시드가 이상인 값을 가져옴
+    .whereGreaterThan("random", randomValue)
+    .orderBy("random", Query.Direction.ASCENDING)
+    .limit(10)
+    .get()
 ```
 
 페이징 시 무제한으로 데이터를 제공하기 위해 어떤 방식을 사용할지, Random시드 관리에 대한 부분에 대해서는 추후 결정이 필요하다.
