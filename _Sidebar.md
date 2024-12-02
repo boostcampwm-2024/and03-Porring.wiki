@@ -42,12 +42,18 @@
 - [⚙ [기술 분석] Firebase & 랜덤 로딩](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EB%B6%84%EC%84%9D%5D-Firebase-&-%EB%9E%9C%EB%8D%A4-%EB%A1%9C%EB%94%A9)
 - [⚙ [기술 분석] ViewModel 공유](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EB%B6%84%EC%84%9D%5D-ViewModel-%EA%B3%B5%EC%9C%A0)
 
+<br/>
+
 - [⚙ [기술 검토] Paging3](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EA%B2%80%ED%86%A0%5D-Paging3)
 - [⚙ [기술 검토] Coil의 디스크 캐싱](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EB%B6%84%EC%84%9D%5D-Coil%EC%9D%98-%EB%94%94%EC%8A%A4%ED%81%AC-%EC%BA%90%EC%8B%B1)
 - [⚙ [기술 검토] PagingSource reset](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EA%B3%A0%EB%AF%BC%5D-Application-Restart,-Navigator,-PagingSource-Invalidate)
 
+<br/>
+
 - [⚙ [기술 결정] Explayer 사용여부](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EA%B2%B0%EC%A0%95%5D-ExoPlayer-%EC%82%AC%EC%9A%A9%EC%97%AC%EB%B6%80)
 - [⚙ [기술 결정] 데이터 별 UID 생성](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EA%B2%B0%EC%A0%95%5D-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B3%84-UID-%EC%83%9D%EC%84%B1)
+
+<br/>
 
 - [⚙ [트러블 슈팅] Chip with TextField(Custom with IntrinsicSize)](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-Chip-with-TextField)
 - [⚙ [트러블 슈팅] WindowInset](https://midi-fenugreek-1d5.notion.site/WindowInset-c0fdaf092e244aeeb1f6476dd7a051ba?pvs=4)
