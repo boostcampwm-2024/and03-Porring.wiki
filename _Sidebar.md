@@ -47,6 +47,7 @@
 - [⚙ [기술 검토] PagingSource reset](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EA%B3%A0%EB%AF%BC%5D-Application-Restart,-Navigator,-PagingSource-Invalidate)
 
 - [⚙ [기술 결정] Explayer 사용여부](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EA%B2%B0%EC%A0%95%5D-ExoPlayer-%EC%82%AC%EC%9A%A9%EC%97%AC%EB%B6%80)
+- [⚙ [기술 결정] 데이터 별 UID 생성](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EA%B2%B0%EC%A0%95%5D-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B3%84-UID-%EC%83%9D%EC%84%B1)
 
 - [⚙ [트러블 슈팅] Chip with TextField(Custom with IntrinsicSize)](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-Chip-with-TextField)
 - [⚙ [트러블 슈팅] WindowInset](https://midi-fenugreek-1d5.notion.site/WindowInset-c0fdaf092e244aeeb1f6476dd7a051ba?pvs=4)
