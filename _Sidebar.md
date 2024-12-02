@@ -43,6 +43,8 @@
 - [⚙ [기술 분석] Firebase & 랜덤 로딩](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EB%B6%84%EC%84%9D%5D-Firebase-&-%EB%9E%9C%EB%8D%A4-%EB%A1%9C%EB%94%A9)
 - [⚙ [기술 결정] Explayer 사용여부](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EA%B2%B0%EC%A0%95%5D-ExoPlayer-%EC%82%AC%EC%9A%A9%EC%97%AC%EB%B6%80)
 - [⚙ [기술 검토] Paging3](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EA%B2%80%ED%86%A0%5D-Paging3)
+- [⚙ [기술 검토] Coil의 디스크 캐싱](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EB%B6%84%EC%84%9D%5D-Coil%EC%9D%98-%EB%94%94%EC%8A%A4%ED%81%AC-%EC%BA%90%EC%8B%B1)
+
 
 <br/>
 
