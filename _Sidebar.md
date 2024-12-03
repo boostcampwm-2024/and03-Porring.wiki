@@ -38,7 +38,7 @@
 - [⚙ [기술 분석] DI](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EB%B6%84%EC%84%9D%5D-DI)
 - [⚙ [기술 분석] Image Compress](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EB%B6%84%EC%84%9D%5D-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%95%95%EC%B6%95)
 - [⚙ [기술 분석] 이미지 리사이징](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EB%B6%84%EC%84%9D%5D-Image-Resizing-&-Caching)
-- [⚙ [기술 분석] Camera](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%B7-Camera)
+- [⚙ [기술 분석] CameraX](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%93%B7-CameraX)
 - [⚙ [기술 분석] Firebase & 랜덤 로딩](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EB%B6%84%EC%84%9D%5D-Firebase-&-%EB%9E%9C%EB%8D%A4-%EB%A1%9C%EB%94%A9)
 - [⚙ [기술 분석] ViewModel 공유](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EB%B6%84%EC%84%9D%5D-ViewModel-%EA%B3%B5%EC%9C%A0)
 - [⚙ [기술 분석] Firestore 쿼리 전략](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EB%B6%84%EC%84%9D%5D-Firestore-%EC%BF%BC%EB%A6%AC-%EC%A0%84%EB%9E%B5)
