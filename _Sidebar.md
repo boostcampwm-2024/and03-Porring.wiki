@@ -60,7 +60,7 @@
 <br/>
 
 - [⚙ [트러블 슈팅] Chip with TextField(Custom with IntrinsicSize)](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-Chip-with-TextField)
-- [⚙ [트러블 슈팅] WindowInset](https://midi-fenugreek-1d5.notion.site/WindowInset-c0fdaf092e244aeeb1f6476dd7a051ba?pvs=4)
+- [⚙ [트러블 슈팅] WindowInset](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-WindowInset-%EB%8B%A4%EB%A3%A8%EA%B8%B0)
 - [⚙ [트러블 슈팅] UI 실시간 반영](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-UI-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EB%B0%98%EC%98%81)
 
 <br/>
