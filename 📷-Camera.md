@@ -74,11 +74,22 @@ _서비스에 필수적으로 사용되는 카메라 기능 제공을 위해 어
 >
 > 3. `Camera2`와 비교해 손쉽게 구현 하면서도, `Extension`을 통해 세부 기능 사용 가능
 
+<br/>
+
+<br/>
+
+<br/>
+
+
 # CameraX
 
 CameraX는 Camera2를 모든 기기에 공통적으로 맞춰 사용할 수 있게 추상화한 라이브러리이다.
 
 ![image](https://github.com/user-attachments/assets/b2dffe25-e091-413b-bc2d-e2eee95930bf)
+
+<br/>
+
+<br/>
 
 ## Camera
 
@@ -128,6 +139,12 @@ public interface Camera {
 
 ```
 
+<br/>
+
+<br/>
+
+<br/>
+
 ## CameraController
 
 CameraController는 Capture, Zoom, Focus, ImageAnalyze등 카메라 관련 컨트롤을 하게 할 수 있는
@@ -138,6 +155,12 @@ CameraController는 Capture, Zoom, Focus, ImageAnalyze등 카메라 관련 컨�
 
 ![image](https://github.com/user-attachments/assets/39763feb-3411-4cc9-a6af-bfff45180b28)
 
+
+<br/>
+
+<br/>
+
+<br/>
 
 ## UseCase
 
@@ -151,6 +174,13 @@ UseCase 이름 그대로 활동 명세이며 카메라가 보통 사용하는 �
 - ImageCapture: 이미지를 캡쳐할 때(사진 찍기) 사용된다.
 - VideoCapture: [1.1.0-alpha12](https://developer.android.com/media/camera/camerax/video-capture?hl=ko)에 추가된 UseCase. 최종으로 정해진 버전이 아니라 추가될 수도, 삭제될 수도 있다. 비디오를 캡쳐할 때 사용된다.
 - ImageAnalysis: 이미지를 분석할 때 사용된다. 이미지 처리는 기본적으로 GPU가 담당하게 된다.(우리가 직접 관여할 수 없다.) 하지만 우리가 이미지를 분석할 때는 반드시 CPU에서 사용해야 한다. 이를 Proxy로 다룰수 있게 제공해 주는 것이 ImageAnalysis이다. 이미지 캡쳐, 동영상 캡쳐와는 관련이 없으며, 현재 카메라가 보고있는 곳의 이미지를 실시간으로 매 프레임 마다 받아와 이미지를 분석할 수 있게하는, 일종의 callback이다. Bitmap으로 바로 받아오지는 않고, ImageProxy라는 타입으로 반환해 준다,(내부에 toBitma() 메서드가 있다.)
+
+
+<br/>
+
+<br/>
+
+<br/>
 
 ## ProcessCameraProvider
 
@@ -213,6 +243,12 @@ suspend fun ListenableFuture<ProcessCameraProvider>.getCameraProvider(context: C
         }, ContextCompat.getMainExecutor(context))
     }
 ```
+
+<br/>
+
+<br/>
+
+<br/>
 
 ## LifecycleCameraController
 
