@@ -349,6 +349,10 @@ class MainActivity : AppCompatActivity() {
     
 }
 ```
+<br/>
+
+<br/>
+
 
 반대로 `LifecycleCameraController(context)` 는 CameraController에서 직접 takePicture를 호출할 수 있다. (내부에 UseCase가 있기 때문에)
 
