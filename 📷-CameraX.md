@@ -1,5 +1,3 @@
-# CameraX
-
 CameraX는 Camera2를 모든 기기에 공통적으로 맞춰 사용할 수 있게 추상화한 라이브러리이다.
 
 ![image](https://github.com/user-attachments/assets/b2dffe25-e091-413b-bc2d-e2eee95930bf)
