@@ -72,8 +72,6 @@
 
 </details>
 
-<br/>
-
-## 팀회고
+# ♻️ 팀회고
 - [🧾 WEEK 1 - 팀 회고](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%A7%BE-WEEK-1-%E2%80%90-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
 - [🧾 WEEK 2 - 팀 회고](https://github.com/boostcampwm-2024/and03-Porring/wiki/%F0%9F%A7%BE-WEEK-2-%E2%80%90-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
