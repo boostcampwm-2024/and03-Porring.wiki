@@ -48,6 +48,7 @@
 - [⚙ [기술 검토] Paging3](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EA%B2%80%ED%86%A0%5D-Paging3)
 - [⚙ [기술 검토] Coil의 디스크 캐싱](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EB%B6%84%EC%84%9D%5D-Coil%EC%9D%98-%EB%94%94%EC%8A%A4%ED%81%AC-%EC%BA%90%EC%8B%B1)
 - [⚙ [기술 검토] PagingSource reset](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EA%B3%A0%EB%AF%BC%5D-Application-Restart,-Navigator,-PagingSource-Invalidate)
+- [⚙ [기술 검토] Camera] (https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99%EF%B8%8F-%5B%EA%B8%B0%EC%88%A0-%EA%B2%80%ED%86%A0%5D-Camera)
 
 <br/>
 
