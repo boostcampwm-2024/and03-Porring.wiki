@@ -47,7 +47,6 @@
 
 - [⚙ [기술 검토] Paging3](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EA%B2%80%ED%86%A0%5D-Paging3)
 - [⚙ [기술 검토] Coil의 디스크 캐싱](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EB%B6%84%EC%84%9D%5D-Coil%EC%9D%98-%EB%94%94%EC%8A%A4%ED%81%AC-%EC%BA%90%EC%8B%B1)
-- [⚙ [기술 검토] PagingSource reset](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EA%B3%A0%EB%AF%BC%5D-Application-Restart,-Navigator,-PagingSource-Invalidate)
 - [⚙ [기술 검토] Camera](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99%EF%B8%8F-%5B%EA%B8%B0%EC%88%A0-%EA%B2%80%ED%86%A0%5D-Camera)
 - [⚙ [기술 검토] Data Structure](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EA%B2%80%ED%86%A0%5D-Data-Structure)
 
@@ -63,6 +62,7 @@
 - [⚙ [트러블 슈팅] WindowInset](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-WindowInset-%EB%8B%A4%EB%A3%A8%EA%B8%B0)
 - [⚙ [트러블 슈팅] UI 실시간 반영](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-UI-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EB%B0%98%EC%98%81)
 - [⚙ [트러블 슈팅] IME Padding](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-IME-Padding)
+- [⚙ [트러블 슈팅] PagingSource reset](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EA%B3%A0%EB%AF%BC%5D-Application-Restart,-Navigator,-PagingSource-Invalidate)
 
 <br/>
 
