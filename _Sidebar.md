@@ -35,7 +35,7 @@
 
 ### ⌨ 개발
 
-- [✅ [기술 결정] Camera]](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9C%85-%5B%EA%B8%B0%EC%88%A0-%EA%B2%B0%EC%A0%95%5D-Camera)
+- [✅ [기술 결정] Camera](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9C%85-%5B%EA%B8%B0%EC%88%A0-%EA%B2%B0%EC%A0%95%5D-Camera)
 - [⚙ [기술 결정] UI Toolkit](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99%EF%B8%8F-%5B%EA%B8%B0%EC%88%A0-%EA%B2%B0%EC%A0%95%5D-UI-Toolkit)
 - [⚙ [기술 결정] Explayer 사용여부](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EA%B2%B0%EC%A0%95%5D-ExoPlayer-%EC%82%AC%EC%9A%A9%EC%97%AC%EB%B6%80)
 - [⚙ [기술 결정] 데이터 별 UID 생성](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EA%B2%B0%EC%A0%95%5D-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B3%84-UID-%EC%83%9D%EC%84%B1)
