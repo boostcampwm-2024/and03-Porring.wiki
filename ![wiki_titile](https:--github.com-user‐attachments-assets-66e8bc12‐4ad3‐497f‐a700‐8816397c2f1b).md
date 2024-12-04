@@ -1,4 +1,3 @@
-![wiki_titile](https://github.com/user-attachments/assets/66e8bc12-4ad3-497f-a700-8816397c2f1b)
 
 ---
 
