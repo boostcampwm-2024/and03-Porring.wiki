@@ -110,6 +110,14 @@ GoogleAuthProvider.getCredential(googleIdTokenCredential.idToken, null).let {
 
 # 프로젝트에 적용하기
 
+<div align="center">
+
+<img width="800" alt="auth_flow" src="https://github.com/user-attachments/assets/fe847105-2c73-4815-8951-9c6b1f3ecbd4">
+
+</div>
+
+<br/>
+
 `Porring`에서는 멀티 모듈을 사용해 Network요청을 분리하고 있었기 때문에 Auth에 대한 요청을 분리해 작성해야 했지만, `CredentialManager`의 경우 `ActivityContext`를 사용해 호출하고, 인증 정보를 가져온다.
 
 물론 `Hilt`를 사용해 <b>Application Context</b>를 공급해 사용할 수 있기도 하지만, `context`의 경우 최대한 Presentation영역에서 처리하는게 옳다고 생각하기도 하고, `CredentialManager`의 경우 사용자와 상호작용을 하기 때문에 Presentation영역에 위치 하는게 맞다고 판단했다.
