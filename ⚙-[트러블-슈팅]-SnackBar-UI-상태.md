@@ -3,12 +3,58 @@ snackBar를 호출하는 과정에서 너무나 많은 요청이 있을 경우 �
 
 https://github.com/user-attachments/assets/2c1878b1-ce01-46fa-9635-d8b735a51175
 
+<br/>
+
+<br/>
+
+<br/>
+
+<br/>
+
+
 또한 MainScreen에서 SnackBar를 처리하고 있기 때문에 하위 스크린에서 SnackBar를 실행시키기 위해서는
 
 Props Drilling으로 Lambda를 함수의 인자로 계속해서 전달해 주어야 했다.
 
+<br/>
+
+<br/>
+
+
 <img width="938" alt="Untitled (23)" src="https://github.com/user-attachments/assets/f516dca5-4cea-4f6f-89cf-98bb0ea6e340">
 
-이를 해결하기 위해 한가지 방법을 생각해 냈다.
+<br/>
+
+<br/>
+
+
+<br/>
+
+<br/>
+
+
+## ❓고민거리
+
+> 1. SnackBar Lambda를 Props Drilling 하지 않고 바로 접근할 수 없을까?
+>
+> 2. 앱에서 일어나는 SnackBar 이벤트를 하나의 Screen에서 모두 일괄처리 할 수 있을까?
+
+이를 해결하기 위해 생각한 방법은 아래와 같다
+
+> 1. SnackBar Lambda를 Props Drilling 하지 않고 바로 접근할 수 없을까?
+
+-> **`CompositionLocal`을 사용하여 current로 접근 가능하게 하자!**
+
+> 2. 앱에서 일어나는 SnackBar 이벤트를 하나의 Screen에서 모두 일괄처리 할 수 있을까?
+
+-> **`MainViewModel`에 SharedFlow를 넣어 모든 SnackBar 이벤트를 순서대로 넣어 MainScreen에서 관찰하여 일괄처리하자!**
+
+
+<br/>
+
+<br/>
+
+
+결과적으로 아래와 같은 구조를 생각해냈다.
 
 <img width="1264" alt="Untitled (24)" src="https://github.com/user-attachments/assets/d93f857c-c737-4794-93cc-ac855ecd0f2a">
