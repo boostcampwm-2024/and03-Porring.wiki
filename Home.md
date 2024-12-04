@@ -72,8 +72,23 @@
 
 ### 🎯 트러블 슈팅
 
-|[▪ Chip with TextField](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-Chip-with-TextField)|[▪ WindowInset](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-WindowInset-%EB%8B%A4%EB%A3%A8%EA%B8%B0)|[▪ UI 실시간 반영](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-UI-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EB%B0%98%EC%98%81)|[▪ IME Padding](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-IME-Padding)|
+|<h3>[▪ Chip with TextField](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-Chip-with-TextField)</h3>|<h3>[▪ WindowInset](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-WindowInset-%EB%8B%A4%EB%A3%A8%EA%B8%B0)</h3>|<h3>[▪ UI 실시간 반영](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-UI-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EB%B0%98%EC%98%81)</h3>|<h3>[▪ IME Padding](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-IME-Padding)</h3>|
 |---|---|---|---|
-|<b>[▪ PagingSource reset](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EA%B3%A0%EB%AF%BC%5D-Application-Restart,-Navigator,-PagingSource-Invalidate)</b>|<b>[▪ SnackBar UI 상태](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-SnackBar-UI-%EC%83%81%ED%83%9C)</b>||||
+|<h3>[▪ PagingSource reset](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EA%B3%A0%EB%AF%BC%5D-Application-Restart,-Navigator,-PagingSource-Invalidate)</h3>|<h3>[▪ SnackBar UI 상태](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-SnackBar-UI-%EC%83%81%ED%83%9C)</h3>|||
+
+<br/>
+
+### 📊 기술 분석
+
+|<h3>[▪ Dependency Injection](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EB%B6%84%EC%84%9D%5D-DI)</h3>|<h3>[▪ Image Compress](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EB%B6%84%EC%84%9D%5D-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%95%95%EC%B6%95)</h3>|<h3>[▪ Image Resizing](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EB%B6%84%EC%84%9D%5D-Image-Resizing-&-Caching)</h3>|<h3>[▪ CameraX](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EB%B6%84%EC%84%9D%5D-CameraX-API)</h3>|
+|---|---|---|---|
+|<h3>[▪ Random Qurey](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EB%B6%84%EC%84%9D%5D-Firebase-&-%EB%9E%9C%EB%8D%A4-%EB%A1%9C%EB%94%A9)</h3>|<h3>[▪ ViewModel 공유](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EB%B6%84%EC%84%9D%5D-ViewModel-%EA%B3%B5%EC%9C%A0)</h3>|<h3>[▪ Firestore 쿼리 전략](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EB%B6%84%EC%84%9D%5D-Firestore-%EC%BF%BC%EB%A6%AC-%EC%A0%84%EB%9E%B5)</h3>||
+
+<br/>
+
+### 📖 기술 검토
+
+|<h3>[▪ Paging3](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EA%B2%80%ED%86%A0%5D-Paging3)</h3>|<h3>[▪ Coil의 디스크 캐싱](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EB%B6%84%EC%84%9D%5D-Coil%EC%9D%98-%EB%94%94%EC%8A%A4%ED%81%AC-%EC%BA%90%EC%8B%B1)</h3>|<h3>[▪ Data Structure](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EA%B2%80%ED%86%A0%5D-Data-Structure)</h3>|<h3>[▪ ExoPlayer](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EA%B2%80%ED%86%A0%5D-ExoPlayer-%EC%82%AC%EC%9A%A9%EC%97%AC%EB%B6%80)</h3>|
+|---|---|---|---|
 
 </div>
