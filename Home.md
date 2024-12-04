@@ -4,11 +4,10 @@
 
 <div align="center">
 
-|　　        　
-[🗃 **Repository**](https://github.com/boostcampwm-2024/and03-Porring/)　　        　|　　　
-[📃 **팀 노션** ](https://midi-fenugreek-1d5.notion.site/Porring-12724fe3ebbb8023baede84d43d38e71?pvs=4 "팀 노션")　     　   　|　　　
-[💡 **피그잼**](https://www.figma.com/board/5rogKirckwrju6M8vLVuq4/Temp---And03?node-id=0-1&t=SyC6H3RUligkLLxz-1 "피그잼")　　        　|　　　
-[🎨 **피그마**](https://www.figma.com/design/4unGJAjWv0rjnGLsdzjR6m/Temp---And03?node-id=0-1&t=dxHOmsJRZm5eyZok-1 "피그마")　　        　|
+[🗃 **Repository**](https://github.com/boostcampwm-2024/and03-Porring/)　　　　　　　　　　|　　　
+[📃 **팀 노션** ](https://midi-fenugreek-1d5.notion.site/Porring-12724fe3ebbb8023baede84d43d38e71?pvs=4 "팀 노션")　　　　　　　　　　|　　　
+[💡 **피그잼**](https://www.figma.com/board/5rogKirckwrju6M8vLVuq4/Temp---And03?node-id=0-1&t=SyC6H3RUligkLLxz-1 "피그잼")　　　　　　　　　　|　　　
+[🎨 **피그마**](https://www.figma.com/design/4unGJAjWv0rjnGLsdzjR6m/Temp---And03?node-id=0-1&t=dxHOmsJRZm5eyZok-1 "피그마")
 
 </div>
 
