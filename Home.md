@@ -1,5 +1,3 @@
-![wiki_titile](https://github.com/user-attachments/assets/66e8bc12-4ad3-497f-a700-8816397c2f1b)
-
 ---
 
 <div align="center">
@@ -12,7 +10,6 @@
 </div>
 
 ---
-
 
 <br/>
 
@@ -35,12 +32,27 @@
 
 </div>
 
-
-
 <br/>
 <br/>
 
-## 🧑‍🤝‍🧑 팀 구성
+# ℹ Project Info
+
+<br/>
+
+<div align="center">
+
+### 📆 개발 기간
+
+**2024.10 ~ 2024.12 (약 6주)**
+
+<br/>
+
+### 🧑‍🤝‍🧑 팀 구성
+
 |![image](https://github.com/user-attachments/assets/52799c15-ccf4-471d-b117-f620733fb0c2)|![image](https://github.com/user-attachments/assets/90de9eb8-f2b2-4f24-aeb7-eb690b01fb12)|![image](https://github.com/user-attachments/assets/4b294d9d-fbe8-4d8d-a25b-67f9cf514e5f)|![image](https://github.com/user-attachments/assets/381559ec-5581-466a-b6fe-bd51e2cc8c46)|
 |:---:|:---:|:---:|:---:|
-|[임용수](https://github.com/inwoo13)|[배영수](https://github.com/Bongpal-dev)|[한문휘](https://github.com/Moony-H)|[강하현](https://github.com/[HahyunKang](https://github.com/HahyunKang))|
+|<img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white"><br/>[임용수](https://github.com/inwoo13)|<img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white"><br/>[배영수](https://github.com/Bongpal-dev)|<img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white"><br/>[한문휘](https://github.com/Moony-H)|<img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white"><br/>[강하현](https://github.com/[HahyunKang](https://github.com/HahyunKang))|
+
+<br/>
+
+</div>
