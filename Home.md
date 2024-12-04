@@ -3,11 +3,11 @@
 ---
 
 <div align="center">
-
-<a href="https://github.com/boostcampwm-2024/and03-Porring/"><img width="200" alt="to_repository" src="https://github.com/user-attachments/assets/aa5f30ee-56f4-4543-a45e-075a591cfb4a"></a>
-<a href="https://midi-fenugreek-1d5.notion.site/Porring-12724fe3ebbb8023baede84d43d38e71?pvs=4"><img width="200" alt="to_notion" src="https://github.com/user-attachments/assets/8eeeb5c7-dbaa-43b7-a2ca-99f3329bf423"></a>
-<a href="https://www.figma.com/design/4unGJAjWv0rjnGLsdzjR6m/Temp---And03?node-id=0-1&t=dxHOmsJRZm5eyZok-1"><img width="200" alt="to_figma" src="https://github.com/user-attachments/assets/5702d021-f4b7-4266-b727-f2a2b6c3c216"></a>
-<a href="https://www.figma.com/board/5rogKirckwrju6M8vLVuq4/Temp---And03?node-id=0-1&t=SyC6H3RUligkLLxz-1"><img width="200" alt="to_figjam" src="https://github.com/user-attachments/assets/6334cdd6-5cbe-4c12-b053-142599dc0237"></a>
+  
+[📖 **Repo**](https://github.com/boostcampwm-2024/and03-Porring)　　　|　　　
+[📃 **팀 노션** ](https://midi-fenugreek-1d5.notion.site/Porring-12724fe3ebbb8023baede84d43d38e71?pvs=4 "팀 노션")　　　|　　　
+[💡 **피그잼**](https://www.figma.com/board/5rogKirckwrju6M8vLVuq4/Temp---And03?node-id=0-1&t=SyC6H3RUligkLLxz-1 "피그잼")　　　|　　　
+[🎨 **피그마**](https://www.figma.com/design/4unGJAjWv0rjnGLsdzjR6m/Temp---And03?node-id=0-1&t=dxHOmsJRZm5eyZok-1 "피그마")
 
 </div>
 
