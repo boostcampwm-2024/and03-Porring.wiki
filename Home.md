@@ -30,32 +30,24 @@
 
 기존의 `SNS`에서 <b><i>Social</i></b>을 <b><i>Photo</i></b>로 대체한 `익명 사진 공유 서비스` 입니다.
 
+<br/>
+<br/>
+
+| 📆 개발 기간 | 2024.10 ~ 2024.12 (약 6주) |
+|---|:---|
+|**Ⓜ 개발 인원**|<img src="https://img.shields.io/badge/K004__강하현-3DDC84?style=flat-square&logo=android&logoColor=white"> <img src="https://img.shields.io/badge/K029__배영수-3DDC84?style=flat-square&logo=android&logoColor=white"> <img src="https://img.shields.io/badge/K042__임용수-3DDC84?style=flat-square&logo=android&logoColor=white"> <img src="https://img.shields.io/badge/K055__한문휘-3DDC84?style=flat-square&logo=android&logoColor=white"> (4명)|
+
+<br/>
+<br/>
+<br/>
+
 </div>
 
-<br/>
-<br/>
-
-# ℹ Project Info
-
-<br/>
+# 🛠 Skill Stack
 
 <div align="center">
 
-### 📆 개발 기간
-
-**2024.10 ~ 2024.12 (약 6주)**
-
 <br/>
-
-### 🧑‍🤝‍🧑 팀 구성
-
-|![image](https://github.com/user-attachments/assets/52799c15-ccf4-471d-b117-f620733fb0c2)|![image](https://github.com/user-attachments/assets/90de9eb8-f2b2-4f24-aeb7-eb690b01fb12)|![image](https://github.com/user-attachments/assets/4b294d9d-fbe8-4d8d-a25b-67f9cf514e5f)|![image](https://github.com/user-attachments/assets/381559ec-5581-466a-b6fe-bd51e2cc8c46)|
-|:---:|:---:|:---:|:---:|
-|<img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white"><br/>[임용수](https://github.com/inwoo13)|<img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white"><br/>[배영수](https://github.com/Bongpal-dev)|<img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white"><br/>[한문휘](https://github.com/Moony-H)|<img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white"><br/>[강하현](https://github.com/[HahyunKang](https://github.com/HahyunKang))|
-
-<br/>
-
-### 🛠 Skill Stack
 
 |Part|Skill|
 |---|---|
@@ -63,5 +55,22 @@
 |Photo|<img src="https://img.shields.io/badge/Camera_X-3DDC84?style=for-the-badge&logo=android&logoColor=white"> <img src="https://img.shields.io/badge/coil-3B6BB4?style=for-the-badge&logo=android&logoColor=white">|
 |DataBase|<img src="https://img.shields.io/badge/Firestore-DD2C00?style=for-the-badge&logo=firebase&logoColor=white"> <img src="https://img.shields.io/badge/Storage-DD2C00?style=for-the-badge&logo=firebase&logoColor=white">|
 |DevOps|<img src="https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white"> <img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white"> <img src="https://img.shields.io/badge/notion-000000?style=for-the-badge&logo=notion&logoColor=white"> <img src="https://img.shields.io/badge/slack-4A154B?style=for-the-badge&logo=slack&logoColor=white"> <img src="https://img.shields.io/badge/figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white">|
+
+<br/>
+<br/>
+
+---
+
+### 🧑‍🤝‍🧑 Team.Kolown
+
+---
+
+<br/>
+
+|![image](https://github.com/user-attachments/assets/52799c15-ccf4-471d-b117-f620733fb0c2)|![image](https://github.com/user-attachments/assets/90de9eb8-f2b2-4f24-aeb7-eb690b01fb12)|![image](https://github.com/user-attachments/assets/4b294d9d-fbe8-4d8d-a25b-67f9cf514e5f)|![image](https://github.com/user-attachments/assets/381559ec-5581-466a-b6fe-bd51e2cc8c46)|
+|:---:|:---:|:---:|:---:|
+|<img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white"><br/>[임용수](https://github.com/inwoo13)|<img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white"><br/>[배영수](https://github.com/Bongpal-dev)|<img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white"><br/>[한문휘](https://github.com/Moony-H)|<img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white"><br/>[강하현](https://github.com/[HahyunKang](https://github.com/HahyunKang))|
+
+<br/>
 
 </div>
