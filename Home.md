@@ -13,10 +13,6 @@
 
 <br/>
 
-# 📃 Summary
-
-<br/>
-
 <div align="center">
 
 <img width="160" alt="symbol" src="https://github.com/user-attachments/assets/79e6a25f-1ba7-4714-aa1b-36d4bcb7e8f3">
@@ -33,21 +29,16 @@
 <br/>
 <br/>
 
+### ℹ Infomation
+
 | 📆 개발 기간 | 2024.10 ~ 2024.12 (약 6주) |
 |---|:---|
 |**Ⓜ 개발 인원**|<img src="https://img.shields.io/badge/K004__강하현-3DDC84?style=flat-square&logo=android&logoColor=white"> <img src="https://img.shields.io/badge/K029__배영수-3DDC84?style=flat-square&logo=android&logoColor=white"> <img src="https://img.shields.io/badge/K042__임용수-3DDC84?style=flat-square&logo=android&logoColor=white"> <img src="https://img.shields.io/badge/K055__한문휘-3DDC84?style=flat-square&logo=android&logoColor=white"> (4명)|
 
 <br/>
 <br/>
-<br/>
 
-</div>
-
-# 🛠 Skill Stack
-
-<div align="center">
-
-<br/>
+### 🛠 Skill Stack
 
 |Part|Skill|
 |---|---|
