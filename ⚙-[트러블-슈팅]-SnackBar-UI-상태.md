@@ -212,6 +212,40 @@ SnackBar의 데이터를 최대 2개 까지만 보여주고 싶었다.
 
 모든 곳에서 MainViewModel의 SnackBar SharedFlow에 데이터를 저장할 수 있게 하자.
 
+![스크린샷 2024-12-05 오후 12 54 18](https://github.com/user-attachments/assets/85d472a7-b6c5-4d9b-853e-d453168e94f5)
+
+
+### [MainActivity.kt](https://github.com/boostcampwm-2024/and03-Porring/blob/dev/feature/main/src/main/java/com/kolown/main/MainActivity.kt)
+```kotlin
+//앱 전체에서 사용할 수 있도록 CompositionLocalProvider로 래핑
+PorringTheme(isLightBars = isLightBars) {
+    CompositionLocalProvider(LocalSnackBarBridge.provides(snackBarBridge)) {
+        MainScreen(
+            navigator = navigator,
+            mainViewModel
+        )
+    }
+}
+```
+
+<br/>
+
+<br/>
+
+
+<br/>
+
+
+### 결과:
+
+여러번 클릭해도 SnackBar는 최대 두번만 뜨게 된다.
+
+
+https://github.com/user-attachments/assets/76bab26f-0cd0-4f46-8751-3207ebb6ad04
+
+
+
+
 
 
 
