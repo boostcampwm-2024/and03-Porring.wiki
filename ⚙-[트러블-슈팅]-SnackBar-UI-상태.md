@@ -96,6 +96,13 @@ sealed class SnackBarEvent {
 }
 ```
 
+<br/>
+
+
+<br/>
+
+<br/>
+
 그 다음 SnackBarHostState에 위의 데이터를 사용하여 SnackBar를 표시하는 Extension 함수를 만들었다.
 
 ![스크린샷 2024-12-05 오전 10 56 48](https://github.com/user-attachments/assets/2cd0bab6-ee2d-4ee5-81fe-07074e4c0591)
@@ -109,6 +116,14 @@ suspend fun SnackbarHostState.showSnackBarWithData(data: SnackBarEvent) =
         duration = SnackbarDuration.Short
     )
 ```
+
+
+<br/>
+
+
+<br/>
+
+<br/>
 
 먼저 SnackBar의 Event를 ViewModel에 전달하기 위한 class SnackBarBridge를 만들었다.
 
