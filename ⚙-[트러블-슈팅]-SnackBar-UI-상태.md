@@ -103,29 +103,7 @@ sealed class SnackBarEvent {
 
 <br/>
 
-그 다음 SnackBarHostState에 위의 데이터를 사용하여 SnackBar를 표시하는 Extension 함수를 만들었다.
-
-![스크린샷 2024-12-05 오전 10 56 48](https://github.com/user-attachments/assets/2cd0bab6-ee2d-4ee5-81fe-07074e4c0591)
-
-### [SnackBarExtension.kt](https://github.com/boostcampwm-2024/and03-Porring/blob/dev/core/common/src/main/kotlin/com/kolown/common/component/SnackBarExtension.kt)
-```kotlin
-suspend fun SnackbarHostState.showSnackBarWithData(data: SnackBarEvent) =
-    showSnackbar(
-        message = data.message,
-        actionLabel = data.actionLabel,
-        duration = SnackbarDuration.Short
-    )
-```
-
-
-<br/>
-
-
-<br/>
-
-<br/>
-
-먼저 SnackBar의 Event를 ViewModel에 전달하기 위한 class SnackBarBridge를 만들었다.
+그 다음 SnackBar의 Event를 ViewModel에 전달하기 위한 class SnackBarBridge를 만들었다.
 
 <br/>
 
@@ -146,3 +124,39 @@ class SnackBarBridge(
     }
 }
 ```
+
+<br/>
+
+
+<br/>
+
+<br/>
+
+SnackBarHostState에 위의 데이터를 사용하여 SnackBar를 표시하는 Extension 함수와
+CompositionLocalProvider에 들어갈 compositionLocal 변수를 만들었다.
+
+![스크린샷 2024-12-05 오전 10 56 48](https://github.com/user-attachments/assets/2cd0bab6-ee2d-4ee5-81fe-07074e4c0591)
+
+### [SnackBarExtension.kt](https://github.com/boostcampwm-2024/and03-Porring/blob/dev/core/common/src/main/kotlin/com/kolown/common/component/SnackBarExtension.kt)
+```kotlin
+
+val LocalSnackBarBridge = compositionLocalOf<SnackBarBridge> { error("No SnackBarHostState provided") }
+
+suspend fun SnackbarHostState.showSnackBarWithData(data: SnackBarEvent) =
+    showSnackbar(
+        message = data.message,
+        actionLabel = data.actionLabel,
+        duration = SnackbarDuration.Short
+    )
+```
+
+
+<br/>
+
+<br/>
+
+<br/>
+
+
+
+
