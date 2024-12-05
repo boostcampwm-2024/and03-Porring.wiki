@@ -58,3 +58,76 @@ Props Drilling으로 Lambda를 함수의 인자로 계속해서 전달해 주어
 결과적으로 아래와 같은 구조를 생각해냈다.
 
 <img width="1264" alt="Untitled (24)" src="https://github.com/user-attachments/assets/d93f857c-c737-4794-93cc-ac855ecd0f2a">
+
+<br/>
+
+
+<br/>
+
+
+<br/>
+
+
+## ✔️ 문제 해결
+
+먼저 SnackBar에게 전달할 데이터인 SnackBarEvent를 만들었다.
+
+우리 서비스에서는 Login화면으로 이동, 혹은 단순 메시지 SnackBar만 존재하기 때문에 두 가지 타입을 Sealed class로 만들었다.
+
+![스크린샷 2024-12-05 오전 10 55 59](https://github.com/user-attachments/assets/b734bdd5-9efa-4cfd-9187-32c52a9362e7)
+
+
+### [SnackBarEvent.kt](https://github.com/boostcampwm-2024/and03-Porring/blob/dev/core/model/src/main/java/com/kolown/model/SnackBarEvent.kt)
+
+```kotlin
+sealed class SnackBarEvent {
+    abstract val message: String
+    abstract val actionLabel: String?
+
+    class LoginRequired : SnackBarEvent() {
+        override val message: String = "로그인 후 이용 가능한 서비스입니다."
+        override val actionLabel: String = "로그인"
+    }
+
+    data class Message(
+        override val message: String,
+        override val actionLabel: String?,
+    ) : SnackBarEvent()
+}
+```
+
+그 다음 SnackBarHostState에 위의 데이터를 사용하여 SnackBar를 표시하는 Extension 함수를 만들었다.
+
+![스크린샷 2024-12-05 오전 10 56 48](https://github.com/user-attachments/assets/2cd0bab6-ee2d-4ee5-81fe-07074e4c0591)
+
+### [SnackBarExtension.kt](https://github.com/boostcampwm-2024/and03-Porring/blob/dev/core/common/src/main/kotlin/com/kolown/common/component/SnackBarExtension.kt)
+```kotlin
+suspend fun SnackbarHostState.showSnackBarWithData(data: SnackBarEvent) =
+    showSnackbar(
+        message = data.message,
+        actionLabel = data.actionLabel,
+        duration = SnackbarDuration.Short
+    )
+```
+
+먼저 SnackBar의 Event를 ViewModel에 전달하기 위한 class SnackBarBridge를 만들었다.
+
+<br/>
+
+![스크린샷 2024-12-05 오전 10 53 43](https://github.com/user-attachments/assets/480e787f-ec99-41cf-9262-13efa7bc7089)
+
+<br/>
+
+### [SnackBarBridge.kt](https://github.com/boostcampwm-2024/and03-Porring/blob/dev/core/common/src/main/kotlin/com/kolown/common/component/SnackBarBridge.kt)
+```kotlin
+class SnackBarBridge(
+    private val onSnackBarDataAdded: (SnackBarEvent) -> Unit
+) {
+    fun postSnackBarEvent(event: SnackBarEvent) {
+        onSnackBarDataAdded(event)
+    }
+    fun postSnackBarString(message: String) {
+        onSnackBarDataAdded(SnackBarEvent.Message(message, null))
+    }
+}
+```
