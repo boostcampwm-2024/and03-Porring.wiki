@@ -33,7 +33,7 @@
 
 | 📆 개발 기간 | 2024.10 ~ 2024.12 (약 6주) |
 |---|:---|
-|**Ⓜ 개발 인원**|<img src="https://img.shields.io/badge/K004__강하현-3DDC84?style=flat-square&logo=android&logoColor=white"> <img src="https://img.shields.io/badge/K029__배영수-3DDC84?style=flat-square&logo=android&logoColor=white"> <img src="https://img.shields.io/badge/K042__임용수-3DDC84?style=flat-square&logo=android&logoColor=white"> <img src="https://img.shields.io/badge/K055__한문휘-3DDC84?style=flat-square&logo=android&logoColor=white"> (4명)|
+|**Ⓜ 개발 인원**|<img src="https://img.shields.io/badge/K004__강하현-000000?style=flat-square&logo=android&logoColor=white"> <img src="https://img.shields.io/badge/K029__배영수-3DDC84?style=flat-square&logo=android&logoColor=white"> <img src="https://img.shields.io/badge/K042__임용수-3DDC84?style=flat-square&logo=android&logoColor=white"> <img src="https://img.shields.io/badge/K055__한문휘-3DDC84?style=flat-square&logo=android&logoColor=white"> (4명)|
 
 <br/>
 <br/>
