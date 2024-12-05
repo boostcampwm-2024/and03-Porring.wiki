@@ -67,7 +67,7 @@
 
 |<h3>[📷 Camera](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9C%85-%5B%EA%B8%B0%EC%88%A0-%EA%B2%B0%EC%A0%95%5D-Camera)</h3>|<h3>[📱 UI Toolkit](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9C%85-%5B%EA%B8%B0%EC%88%A0-%EA%B2%B0%EC%A0%95%5D-UI-Toolkit-%E2%80%90-Copmpose)</h3>|<h3>[🏷 데이터 식별자 지정](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9C%85-%5B%EA%B8%B0%EC%88%A0-%EA%B2%B0%EC%A0%95%5D-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B3%84-UID-%EC%83%9D%EC%84%B1)</h3>|<h3>[🔎 검색기능](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9C%85-%5B%EA%B8%B0%EC%88%A0-%EA%B2%B0%EC%A0%95%5D-Debounce-&-Paging-%EC%82%AC%EC%9A%A9%ED%95%B4%EC%84%9C-%EA%B2%80%EC%83%89-%EA%B5%AC%ED%98%84)</h3>|
 |---|---|---|---|
-|<h3>[🔑 Google Login](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9C%85-%5B%EA%B8%B0%EC%88%A0-%EA%B2%B0%EC%A0%95%5D-Google-Login)</h3>||||
+|<h3>[🔑 Google Login](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9C%85-%5B%EA%B8%B0%EC%88%A0-%EA%B2%B0%EC%A0%95%5D-Google-Login)</h3>|<h3> [📄 Skeleton UI](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9C%85-%5B%EA%B8%B0%EC%88%A0-%EA%B2%B0%EC%A0%95%5D-%EC%8A%A4%EC%BC%88%EB%A0%88%ED%86%A4-UI%EB%A1%9C-%EC%82%AC%EC%9A%A9%EC%84%B1-%EA%B0%9C%EC%84%A0)</h3>|||
 
 <br/>
 
