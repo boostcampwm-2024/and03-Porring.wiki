@@ -10,7 +10,7 @@
 
 ## 🔍HiltViewModel
 Porring에서는 HiltViewModel을 사용하고 있다. hiltViewModel의 내부 코드를 보면 viewModelStoreOwner을 필요로 하고 있는 것을 볼 수 있다. ViewModel은 ViewModelStoreOwner의 생명주기를 따른다. 예를 들어, activity가 소멸되면 해당 acivity에 연결된 viewmodel도 소멸된다.  
-```
+```kotlin
 @Composable
 public inline fun <reified VM : ViewModel> hiltViewModel(
     viewModelStoreOwner: ViewModelStoreOwner = checkNotNull(LocalViewModelStoreOwner. current) {         "No ViewModelStoreOwner was provided via LocalViewModelStoreOwner"     },
@@ -20,7 +20,7 @@ public inline fun <reified VM : ViewModel> hiltViewModel(
 Jetpack Compose에서 NavBackStackEntry를 사용하면, 해당 목적지에 연결된 ViewModel을 생성할 수 있다. NavBackEntry가 ViewModelStoreOwner의 역할을 수행한다고 볼 수 있는데, 이렇게 한다면, 해당 목적지(화면)가 활성화되어 있는 동안에만 ViewModel이 유지된다. 
 
 ## 프로젝트 적용
-```
+```kotlin
 navBackStackEntry = { navigator.navController.getBackStackEntry(MainMenu.Home.route) }
 			        
 fun NavGraphBuilder.searchNavGraph(
