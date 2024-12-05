@@ -67,7 +67,6 @@
 - [⚙ [트러블 슈팅] IME Padding](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-IME-Padding)
 - [⚙ [트러블 슈팅] PagingSource reset](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%EA%B8%B0%EC%88%A0-%EA%B3%A0%EB%AF%BC%5D-Application-Restart,-Navigator,-PagingSource-Invalidate)
 - [⚙ [트러블 슈팅] SharedFlow - SnackBar](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-SnackBar-UI-%EC%83%81%ED%83%9C)
-
 - [⚙ [트러블 슈팅] Camera와 Lifecycle 동기화](https://github.com/boostcampwm-2024/and03-Porring/wiki/%E2%9A%99-%5B%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85%5D-Camera%EC%99%80-Lifecycle-%EB%8F%99%EA%B8%B0%ED%99%94)
 
 <br/>
