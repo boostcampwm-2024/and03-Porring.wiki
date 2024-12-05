@@ -43,11 +43,15 @@ Props Drilling으로 Lambda를 함수의 인자로 계속해서 전달해 주어
 
 이를 해결하기 위해 생각한 방법은 아래와 같다
 
->1. SnackBar Lambda를 Props Drilling 하지 않고 바로 접근할 수 없을까?
->
->3. 기타 모든 곳에서 SnackBar에 자유롭게 접근할 수 없을까?
+> 1.SnackBar Lambda를 Props Drilling 하지 않고 바로 접근할 수 없을까?
+
+> 3.기타 모든 곳에서 SnackBar에 자유롭게 접근할 수 없을까?
 
 -> **`CompositionLocal`을 사용하여 current로 접근 가능하게 하자!**
+
+<br/>
+
+<br/>
 
 > 2. 앱에서 일어나는 SnackBar 이벤트를 하나의 Screen에서 모두 일괄처리 할 수 있을까?
 
