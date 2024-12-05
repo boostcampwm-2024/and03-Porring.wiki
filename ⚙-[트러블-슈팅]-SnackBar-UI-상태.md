@@ -160,3 +160,35 @@ suspend fun SnackbarHostState.showSnackBarWithData(data: SnackBarEvent) =
 
 
 
+SnackBar의 데이터를 최대 2개 까지만 보여주고 싶었다.
+
+그럼 현재 보여지고 있는 SnackBar 1개와, 그 사이에 들어온 SnackBar Data 1개.
+
+즉, 대기 큐에는 1개만 들어가야 한다.
+
+그래서 SharedFlow에 extraBufferCapacity를 1로 놓고, 새로운 데이터가 들어오면 아직 보여주지 않은 낡은 데이터를 없애기 위해 BufferOverflow.DROP_OLDEST를 해 주었다.
+
+
+![스크린샷 2024-12-05 오전 11 27 06](https://github.com/user-attachments/assets/58d58963-b52d-4735-9ddc-9a8fd8d50332)
+
+
+### [MainViewModel.kt](https://github.com/boostcampwm-2024/and03-Porring/blob/dev/feature/main/src/main/java/com/kolown/main/MainViewModel.kt)
+```kotlin
+    private val _snackBarFlow = MutableSharedFlow<SnackBarEvent>(
+        replay = 0,//새로운 구독자가 생기면 재발행 할 데이터 (재발행 안함)
+        extraBufferCapacity = 1,//버퍼의 크기(대기큐. 기획상 1개만)
+        onBufferOverflow = BufferOverflow.DROP_OLDEST//(새로운 데이터가 들어올 시 낡은 데이터를 버퍼에서 제거)
+    )
+    val snackBarFlow = _snackBarFlow.asSharedFlow()
+
+    fun postSnackBarData(data: SnackBarEvent) {
+        viewModelScope.launch {
+            _snackBarFlow.emit(data)
+        }
+    }
+```
+
+
+데이터를 담을 **SharedFlow**를 ViewModel에 만들자.
+
+
